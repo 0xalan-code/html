@@ -1,16 +1,21 @@
 body { 
-    background-color: orange;
+    background-image: url("https://wallpapers.com/images/hd/cyber-ghost-hacker-full-hd-acjrquzt1fml08if.jpg");
+    background-size: cover;
+
+    
+    
 }
 h1 {
-    color: black;
+    color: whitesmoke;
     justify-content: center;
     display: flex;
     text-align: center;
     font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 .div1 {
     display: flex;
-    border: 2px solid black;
+    border: 2px solid green;
     font-size: 35px;
     align-items: center;
     justify-content: center;
@@ -19,14 +24,14 @@ h1 {
     padding: 20px;
     width: 250px;
     height: 180px;
-    background-color: darkorange;
+    background-color: darkgreen;
     margin: 50px auto;
     gap: 20px;
     
 }
 .div2 {
     display: flex;
-    border: 2px solid black;
+    border: 2px solid green;
     font-size: 35px;
     align-items: center;
     justify-content: center;
@@ -35,11 +40,14 @@ h1 {
     padding: 20px;
     width: 300px;
     height: 180px;
-    background-color: darkorange;
+    background-color: darkgreen;
     margin: 50px auto;
     gap: 20px;
 }
 button {
     font-size: 25px;
     border-radius: 10px;
+}
+label {
+    color:whitesmoke
 }
