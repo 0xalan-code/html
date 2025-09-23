@@ -1,0 +1,26 @@
+body {
+	background-color: ghostwhite;
+}
+.titulo {
+	color: black;
+	text-align: center;
+	font-size: 110px;
+}
+.div1 {
+	font-size: 35px;
+}
+.div2 {
+	font-size: 35px;
+}
+.div3 {
+	font-size: 35px;
+}
+.h4 {
+	text-align: center;
+}
+button {
+	border-radius: 20px;
+}
+button:hover {
+	cursor: progress;
+}

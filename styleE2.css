@@ -1,0 +1,45 @@
+body { 
+    background-color: orange;
+}
+h1 {
+    color: black;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    font-size: 50px;
+}
+.div1 {
+    display: flex;
+    border: 2px solid black;
+    font-size: 35px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    flex-direction: column;
+    padding: 20px;
+    width: 250px;
+    height: 180px;
+    background-color: darkorange;
+    margin: 50px auto;
+    gap: 20px;
+    
+}
+.div2 {
+    display: flex;
+    border: 2px solid black;
+    font-size: 35px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px auto;
+    flex-direction: column;
+    padding: 20px;
+    width: 300px;
+    height: 180px;
+    background-color: darkorange;
+    margin: 50px auto;
+    gap: 20px;
+}
+button {
+    font-size: 25px;
+    border-radius: 10px;
+}
