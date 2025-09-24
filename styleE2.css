@@ -1,48 +1,53 @@
 body { 
     background-image: url("https://wallpapers.com/images/hd/cyber-ghost-hacker-full-hd-acjrquzt1fml08if.jpg");
-    background-size: cover;
-
-    
-    
+    background-size: cover;   
 }
-h1 {
-    color: whitesmoke;
+.h1 {
+    color: darkgreen;
     justify-content: center;
     display: flex;
     text-align: center;
-    font-size: 50px;
+    font-size: 23px;
     font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid black;
+    border-radius: 10px;
+    flex-direction: column;
+    background-color: black;
+    height: 70px;
+    width: 800px;
+    margin: 0 auto;
+    margin-bottom: 100px;
 }
 .div1 {
     display: flex;
-    border: 2px solid green;
+    border: 2px solid darkgreen;
     font-size: 35px;
     align-items: center;
     justify-content: center;
-    margin-top: 30px;
+    margin-top: 50px;
     flex-direction: column;
     padding: 20px;
     width: 250px;
     height: 180px;
-    background-color: darkgreen;
-    margin: 50px auto;
-    gap: 20px;
+    background-image: url("https://www.shutterstock.com/image-photo/computer-hacker-mask-hoodie-over-260nw-1387389386.jpg");
+    margin: 70px auto;
+    gap: 50px;
     
 }
 .div2 {
     display: flex;
-    border: 2px solid green;
+    border: 2px solid darkgreen;
     font-size: 35px;
     align-items: center;
     justify-content: center;
-    margin-top: 50px auto;
+    margin-top: 60px auto;
     flex-direction: column;
     padding: 20px;
     width: 300px;
     height: 180px;
-    background-color: darkgreen;
-    margin: 50px auto;
-    gap: 20px;
+    background-image: url("https://www.shutterstock.com/image-photo/computer-hacker-mask-hoodie-over-260nw-1387389386.jpg");
+    margin: 70px auto;
+    gap: 50px;
 }
 button {
     font-size: 25px;

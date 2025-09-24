@@ -1,7 +1,7 @@
 body {
       font-family: Arial, sans-serif;
-      background-color: gray;
-      
+      background-image: url("https://st3.depositphotos.com/1021974/12658/i/950/depositphotos_126584852-stock-photo-random-numbers-background.jpg") ;
+      background-size: cover;
 }
 .calculadora {  
       background-color: black;
@@ -58,11 +58,17 @@ body {
       background-color: #f94144;
       color: white;
     }
-    .h1 {
-        display: flex;
-        margin: 0 auto;
-        margin-left: 130px;
-        font-size: 80px;
-        text-align: center;
     
+    
+    .h1 {
+      display: flex;
+      font-size: 50px;
+      justify-content: center;
+      align-items: center;
+      border: 2px solid white;
+      background-color: whitesmoke;
+      border-radius: 10px;
+      margin: 0 auto;
+      width: 780px;
+      height: 120px;
     }

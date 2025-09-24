@@ -7,16 +7,18 @@
         <link rel="stylesheet" href="styleE2.css">
     </head>
     <body>
-        <h1 class="borda"><u><b>Escolha uma ação duvidosa!</b></u></h1>
+        <div class="h1">
+        <h1 id="resultado"><u><b>Choose a Dubious Action</b></u></h1>
+        </div>
         <div class="div1">
-            <label>Botão duvidoso 1</label>
-            <button onclick="window.location.href='exemplo4.html'">Clique aqui</button>
+            <label>Dubious Action 1</label>
+            <button onclick="window.location.href='exemplo4.html'">Click Here</button>
         </div>
-        <div class="div2">
-            <label>Botão duvidoso 2</label>
-            <input type="number" id="escolha um numero" placeholder="Digite um numero">
-            <button>Clique aqui</button>
-        </div>
+         <div class="div2">
+            <label for="numero">Dubious Action 2</label>
+            <input type="number" id="numero" placeholder="Enter a number">
+            <button onclick="parouimpar()">Click Here</button>
+    </div>
     </body>
     <script src="scriptE2.js"></script>
 </html>
