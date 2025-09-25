@@ -8,11 +8,13 @@ body {
     display: flex;
     text-align: center;
     font-size: 23px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: monospace;
+    text-shadow: 0 0 5px #0f0;
     border: 2px solid black;
     border-radius: 10px;
     flex-direction: column;
     background-color: black;
+    padding: 20px;
     height: 70px;
     width: 800px;
     margin: 0 auto;
@@ -24,9 +26,9 @@ body {
     font-size: 35px;
     align-items: center;
     justify-content: center;
-    margin-top: 50px;
+    margin-top: 40px;
     flex-direction: column;
-    padding: 20px;
+    padding: 25px;
     width: 250px;
     height: 180px;
     background-image: url("https://www.shutterstock.com/image-photo/computer-hacker-mask-hoodie-over-260nw-1387389386.jpg");
@@ -37,22 +39,70 @@ body {
 .div2 {
     display: flex;
     border: 2px solid darkgreen;
-    font-size: 35px;
+    font-size: 40px;
     align-items: center;
     justify-content: center;
-    margin-top: 60px auto;
     flex-direction: column;
-    padding: 20px;
+    padding: 40px;
     width: 300px;
     height: 180px;
     background-image: url("https://www.shutterstock.com/image-photo/computer-hacker-mask-hoodie-over-260nw-1387389386.jpg");
-    margin: 70px auto;
-    gap: 50px;
+    margin: 60px auto;
+    gap: 40px;
 }
-button {
-    font-size: 25px;
-    border-radius: 10px;
+.button {
+    padding: 8px;
+    font-size: 18px;
+    color: darkgray;
+    background-color: green;
+    text-shadow: 2 0 5px darkgray;  
+    transition: background-color 0.2s;
+}
+button:hover {
+  background-color: #ddd;
 }
 label {
-    color:whitesmoke
+    color: #e0e0e0;
+    padding: 8px 12px;
+    border-radius: 3px;
+    font-family: monospace;
+    text-shadow: 0 0 5px #0f0;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+  body {
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  .h1 {
+    font-size: 18px;
+    width: 90%;
+    height: auto;
+    padding: 15px;
+    margin-bottom: 50px;
+    text-align: center;
+  }
+
+  .div1, .div2 {
+    width: 60%;
+    height: auto;
+    padding: 20px;
+    font-size: 24px;
+    gap: 20px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  button {
+    font-size: 20px;
+    padding: 10px 15px;
+  }
+
+  label {
+    font-size: 16px;
+  }
 }
