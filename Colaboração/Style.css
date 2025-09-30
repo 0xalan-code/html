@@ -1,0 +1,10 @@
+body {
+    background-color: hotpink;
+}
+.div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 50px auto;
+    flex-direction: column;
+}
