@@ -40,7 +40,6 @@ function App() {
         type="number"
         placeholder="Digite um número"
         onChange={handleChange}
-        
       />
       <h2>Resultado: {resultado}</h2>
       <p>Você digitou: <strong>{numero !== '' ? numero : 'nenhum número'}</strong></p>
